@@ -60,7 +60,7 @@
 | راه | لینک |
 | --- | --- |
 | دانلود مستقیم APK نسخهٔ 1.4.8 | [TaskYar-v1.4.8.apk](https://github.com/mohammadamin-mohabbati/taskyar/releases/download/v1.4.8/TaskYar-v1.4.8.apk) |
-| دریافت از مایکت | [myket.ir/app/com.mohabbati.taskyar](https://myket.ir/app/com.mohabbati.taskyar) |
+| دریافت از مایکت | [m[myket.ir/app/com.mohabbati.taskyar](https://myket.ir/app/com.mohabbati.taskyar) |
 | همهٔ نسخه‌ها | [صفحهٔ Releases](https://github.com/mohammadamin-mohabbati/taskyar/releases) |
 
 > نصب مستقیم APK: پس از دانلود، اگر اندروید اجازهٔ نصب نداد، گزینهٔ «نصب برنامه‌های ناشناس» را برای مرورگر یا فایل‌منیجر خود فعال کنید.
