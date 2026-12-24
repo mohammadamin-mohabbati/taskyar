@@ -6,13 +6,13 @@
 
 **پلنر شیک کارهای روزانه — فارسی، شمسی، کاملاً آفلاین**
 
-[![نسخه](https://img.shields.io/badge/نسخه-1.4.8-10b981)](https://github.com/mohammadamin-mohabbati/taskyar/releases)
+[![نسخه](https://img.shields.io/badge/نسخه-1.4.9--beta2-10b981)](https://github.com/mohammadamin-mohabbati/taskyar/releases)
 [![اندروید](https://img.shields.io/badge/اندروید-7.0_به_بالا-3ddc84)](#مشخصات-فنی)
 [![آفلاین](https://img.shields.io/badge/کاملاً_آفلاین-بدون_دسترسی_اینترنت-059669)](#حریم-خصوصی)
 [![مایکت](https://img.shields.io/badge/مایکت-مشاهده_در_مایکت-ef4444)](https://myket.ir/app/com.mohabbati.taskyar)
 
-<a href="https://github.com/mohammadamin-mohabbati/taskyar/releases/download/v1.4.8/TaskYar-v1.4.8.apk">
-  <img src="https://img.shields.io/badge/دانلود_APK_نسخه_1.4.8-دانلود_مستقیم-10b981?style=for-the-badge" alt="دانلود مستقیم APK" />
+<a href="https://github.com/mohammadamin-mohabbati/taskyar/releases/download/v1.4.9-beta2/TaskYar-v1.4.9-beta2.apk">
+  <img src="https://img.shields.io/badge/دانلود_APK_نسخه_1.4.9_beta2-دانلود_مستقیم-10b981?style=for-the-badge" alt="دانلود مستقیم APK" />
 </a>
 &nbsp;
 <a href="https://myket.ir/app/com.mohabbati.taskyar">
@@ -47,6 +47,9 @@
 - **اهداف** — تعریف هدف، انتساب کارها به هدف، درصد سهم هر کار و نوار پیشرفت
 - **یادآور** — نوتیفیکیشن دقیق روی ساعت انجام، حتی چند دقیقه قبل از کار
 - **ضبط صدا درون‌برنامه‌ای** — ضبط یادداشت صوتی تا ۲ دقیقه و پخش سریع در خود فهرست، بدون هیچ برنامهٔ خارجی
+- **تعویض آیکون برنامه** — انتخاب بین دو آیکون «اصلی» و «دخترانه» از تنظیمات
+- **پیش‌نمایش صدای یادآور** — با لمس هر گزینه، همان صدا همان‌جا پخش می‌شود؛ دقیقاً مثل تغییر زنگ گوشی
+- **ویجت صفحهٔ اصلی** — کارهای امروز روی ویجت با هم‌گام‌سازی خودکار، هم‌تم گوشی و دوزبانه
 - **جزئیات بدون ویرایش** — دیدن کامل مشخصات هر کار با دکمهٔ «جزئیات» و گوش دادن به ضبط‌ها
 - **یادداشت سریع** — ثبت فوری یادداشت به‌صورت کار
 - **جستجو و فیلتر** — بر اساس بازهٔ زمانی، وضعیت، دسته، اولویت و هدف
@@ -59,7 +62,7 @@
 
 | راه | لینک |
 | --- | --- |
-| دانلود مستقیم APK نسخهٔ 1.4.8 | [TaskYar-v1.4.8.apk](https://github.com/mohammadamin-mohabbati/taskyar/releases/download/v1.4.8/TaskYar-v1.4.8.apk) |
+| دانلود مستقیم APK نسخهٔ 1.4.9-beta2 | [TaskYar-v1.4.9-beta2.apk](https://github.com/mohammadamin-mohabbati/taskyar/releases/download/v1.4.9-beta2/TaskYar-v1.4.9-beta2.apk) |
 | دریافت از مایکت | [m[myket.ir/app/com.mohabbati.taskyar](https://myket.ir/app/com.mohabbati.taskyar) |
 | همهٔ نسخه‌ها | [صفحهٔ Releases](https://github.com/mohammadamin-mohabbati/taskyar/releases) |
 
@@ -70,9 +73,9 @@
 | مورد | مقدار |
 | --- | --- |
 | نام پکیج | `com.mohabbati.taskyar` |
-| نسخهٔ فعلی | 1.4.8 (کد نسخهٔ ۳۰) |
+| نسخهٔ فعلی | 1.4.9-beta2 (کد نسخهٔ ۳۳) |
 | حداقل اندروید | 7.0 (API 24) |
-| حجم APK | حدود ۸.۶ مگابایت |
+| حجم APK | حدود ۷.۸ مگابایت |
 | دسترسی اینترنت | ندارد |
 | زبان رابط | فارسی |
 
